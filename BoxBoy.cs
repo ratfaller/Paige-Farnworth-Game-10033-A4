@@ -32,36 +32,36 @@ namespace MohawkGame2D
         {
             Draw.SetLineSize(3);
             ///Draws BoxBoy's body
-            Draw.Rectangle(x + 375, 500, 40, 40);
+            Draw.Rectangle(x + 370, 490, 50, 50);
             Draw.SetFillColor(Color.White);
             Draw.SetLineColor(Color.Black);
 
             ///Draws BoxBoy's left eye
             if (Input.IsKeyboardKeyDown(KeyboardKey.Right))
             {
-                Draw.Rectangle(x + 390, 515, 5, 5);
+                Draw.Rectangle(x + 390, 510, 5, 5);
             }
             else if (Input.IsKeyboardKeyDown(KeyboardKey.Left))
             {
-                Draw.Rectangle(x + 380, 515, 5, 5);
+                Draw.Rectangle(x + 380, 510, 5, 5);
             }
             else
             {
-                Draw.Rectangle(x + 385, 515, 5, 5);
+                Draw.Rectangle(x + 385, 510, 5, 5);
             }
 
             ///Draws BoxBoy's right eye
             if (Input.IsKeyboardKeyDown(KeyboardKey.Right))
             {
-                Draw.Rectangle(x + 405, 515, 5, 5);
+                Draw.Rectangle(x + 405, 510, 5, 5);
             }
             else if (Input.IsKeyboardKeyDown(KeyboardKey.Left))
             {
-                Draw.Rectangle(x + 395, 515, 5, 5);
+                Draw.Rectangle(x + 395, 510, 5, 5);
             }
             else
             {
-                Draw.Rectangle(x + 400, 515, 5, 5);
+                Draw.Rectangle(x + 400, 510, 5, 5);
             }
 
             ///Draws left leg
